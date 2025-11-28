@@ -1,0 +1,118 @@
+# Compiled class files
+*.class
+
+# Build directories (Java/Maven/Gradle)
+/build/
+/out/
+/target/
+backend/target/
+**/target/
+/bin/
+**/bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Maven
+/mvnw
+/mvnw.cmd
+/.mvn/
+
+# Gradle
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+
+# Logs
+*.log
+logs/
+/log/
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*.orig
+
+# Package files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Environment variables (DO NOT COMMIT SECRETS!)
+.env
+.env.local
+.env.*.local
+**/.env.local
+
+# Template .env files are OK to commit:
+# .env.production (template)
+# .env.docker (template)
+# .env.example (template)
+
+# Kubernetes secrets (NEVER commit secrets!)
+k8s/backend/secrets.yaml
+k8s/frontend/secrets.yaml
+k8s/**/secrets.yaml
+
+# Kubeconfig files
+kubeconfig.yaml
+*.kubeconfig
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Frontend build outputs
+dist/
+**/dist/
+build/
+**/build/
+.next/
+out/
+.nuxt/
+.cache/
+.parcel-cache/
+.vite/
+**/.vite/
+
+# Frontend dependencies and cache
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.pnpm-store/
+.yarn/
+.npm/
+.turbo/
+
+# Frontend environment files
+.env.development
+.env.test

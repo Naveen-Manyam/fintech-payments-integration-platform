@@ -1,0 +1,86 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# IDE files
+.idea
+.vscode
+.eclipse
+.project
+.classpath
+.settings
+*.iml
+*.iws
+*.ipr
+
+# Documentation
+*.md
+README*
+CHANGELOG*
+LICENSE*
+docs/
+
+# Build artifacts (keep target/ root for Maven build)
+target/classes
+target/test-classes
+target/maven-status
+target/generated-sources
+target/generated-test-sources
+target/maven-archiver
+target/surefire-reports
+target/*.original
+
+# Test files
+src/test/
+**/test/
+**/*Test.java
+**/*Tests.java
+
+# Logs and temporary files
+logs/
+*.log
+*.log.*
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+Jenkinsfile
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+package-lock.json
+yarn.lock
+
+# Other
+.claude/
+*.class
+*.jar
+!**/target/*.jar
